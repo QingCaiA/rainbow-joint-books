@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 334" width="820" height="334">
+<title>One edge exchange between two nine-vertex graphs</title>
+<rect width="820" height="334" fill="#f7f8f4" rx="16"/>
+<path d="M410 24 V310" stroke="#ccd5d8"/>
+<g font-family="Arial, sans-serif" fill="#172e43">
+<g transform="translate(0 0)">
+<text x="28" y="40" font-size="23" font-weight="bold" fill="#08766e">C    Superlinear</text>
+<path d="M44 199 L99 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 94 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M99 199 L154 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 259 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 94 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M125 95 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 259 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M44 199 L125 95" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 154 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 154 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M154 199 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M154 199 L125 95" stroke="#08766e" stroke-width="7"/>
+<path d="M99 199 L125 95" stroke="#08766e" stroke-width="7"/>
+<path d="M361 199 L209 199" stroke="#08766e" stroke-width="7"/>
+<circle cx="44" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="44" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="99" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="99" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="154" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="154" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="125" cy="95" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="125" y="100" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="209" cy="199" r="14" stroke="#183149" fill="#182f46" stroke-width="2"/>
+<text x="209" y="204" font-size="15" fill="white" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="361" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="361" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="285" cy="94" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="99" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="285" cy="154" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="159" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="285" cy="259" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="264" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">5</text>
+<text x="28" y="304" font-size="16">Base path   0 – 1 – 2 – 8</text>
+</g>
+<g transform="translate(410 0)">
+<text x="28" y="40" font-size="23" font-weight="bold" fill="#b24022">D    Linear</text>
+<path d="M44 199 L110 228" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 94 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 259 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 94 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M110 228 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 259 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M44 199 L109 95" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M208 124 L109 95" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 154 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M285 154 L361 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M208 124 L209 199" stroke="#8392a0" stroke-width="2.5"/>
+<path d="M109 95 L209 199" stroke="#b24022" stroke-width="7"/>
+<path d="M110 228 L109 95" stroke="#b24022" stroke-width="7"/>
+<path d="M361 199 L209 199" stroke="#b24022" stroke-width="7"/>
+<circle cx="44" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="44" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="110" cy="228" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="110" y="233" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="208" cy="124" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="208" y="129" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="109" cy="95" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="109" y="100" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="209" cy="199" r="14" stroke="#183149" fill="#182f46" stroke-width="2"/>
+<text x="209" y="204" font-size="15" fill="white" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="361" cy="199" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="361" y="204" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="285" cy="94" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="99" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="285" cy="154" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="159" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="285" cy="259" r="14" stroke="#183149" fill="white" stroke-width="2"/>
+<text x="285" y="264" font-size="15" fill="#172e43" text-anchor="middle" font-weight="bold">5</text>
+<text x="28" y="304" font-size="16">Base path   0 – 1 – 8 – 2</text>
+</g>
+</g>
+</svg>
