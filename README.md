@@ -1,3 +1,15 @@
+## [The order of the rainbow quota threshold for a gem and a three-page book sharing one vertex](SharpHinge/README.md)
+
+宝石图与三页书共一点的彩虹配额阈值增长阶
+
+Let C have vertices 0 through 8 and edges 01, 12, 28, 06, 16, 26, 68, 78, 37, 38, 47, 48, 57, 58. For a positive integer k, let g(C,k) be the least nonnegative integer N such that for every n ≥ N, every list of k nonnegative integer counts summing to n(n−1)/2 can be realized as the colour counts of the edges of the complete graph on n vertices with no rainbow subgraph copy of C. All 14 specified edges must have distinct colours in a rainbow copy. We prove that g(C,k) has order k^(5/4) as k → ∞ (i.e., matching upper and lower bounds of order k^(5/4)).
+
+This software supplement contains Lean 4.19.0 sources, Chinese mathematical notes and verification records. Formal checks cover the stated Lean declarations and use precompiled dependencies. QingCaiA directed the research. OpenAI Codex contributed proofs, software and documentation. Gemini Helium reviewed the draft release wording. This release makes no claim of priority or of independent human peer review.
+
+[数学报告](SharpHinge/研究结论与证明.md) · [Verification](SharpHinge/形式化核验与复算.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-joint-books/tree/7a8fe48972e0aa5b6b433bf9bd8f82611b832595)
+
+---
+
 # One-vertex unions and common neighbours in rainbow avoidance
 
 [中文说明](README.zh-CN.md) · [Paper and mathematical proofs in Chinese](PAPER.md) · [Theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Verification log](verification/check.txt)

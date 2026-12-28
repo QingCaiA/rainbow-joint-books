@@ -1,0 +1,35 @@
+Job limit for private commitment (bytes) 4294967296
+PASS 113 pinned parent proof modules plus replay, three pins, local dependency and job helpers
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Cli revision checked, no local compiled directory. Omitted from search path. Any missing import fails compilation.
+Private external source fb44e2a3bc867af3e474e4f5cce3cbfae076bc30acfdeb7a84d6348b2a2927de  Mathlib/Data/Fin/Tuple/Sort.lean
+Private external object 1db18659c31397bf2cfbef4e9036c0e7dc463f2942743ef0c8b402a7397c6fdd  Mathlib/Data/Fin/Tuple/Sort.olean
+LEAN_PATH is a fresh build directory followed by 8 existing external roots (Mathlib privately supplemented if needed).
+Source checks passed for 134 modules and 552 named public theorems and lemmas.
+PASS fresh compilation
+'Rainbow.Hinge.A3.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Five.realizeC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Five.leastC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Hinge.Match.rowProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.ExactCheck.checkOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Hinge.Match.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Hinge.Match.forceC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rainbow.Hinge.Match.sharpC' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS transitive axiom audit for 2151 declarations, union [propext, Quot.sound, Classical.choice]
+ROOT Rainbow.Hinge.Match.forceC internal=424 newlower=true construction=false lower=false
+ROOT Rainbow.Hinge.Match.sharpC internal=588 newlower=true construction=true lower=false
+ROOT Rainbow.Hinge.Match.finite internal=280 newlower=false construction=false lower=false
+ROOT Rainbow.Five.realizeC internal=180 newlower=false construction=true lower=false
+ROOT Rainbow.Five.leastC internal=182 newlower=false construction=true lower=false
+ROOT Rainbow.Hinge.A3.forceC internal=356 newlower=false construction=false lower=true
+ROOT Rainbow.Five.boundsC internal=524 newlower=false construction=true lower=true
+ROOT Rainbow.FiveCheck.checkLiteral internal=181 newlower=false construction=true lower=false
+PASS full closure physical=2152 distinct=2151 visited=18333 axioms=#[Quot.sound, Classical.choice, propext]
+  identical theorem Rainbow.Cuts.spend.eq_1
+2152 entries, 1 identical repeats
+PASS kernel replay, 134 modules, 2151 declarations, 1715 theorem declarations
+PASS all checks
+Per-process peak private commitment (bytes) 3408105472
+134 / 134 object digests match the preliminary build
+157 commands have recorded zero exit codes
+SHA256 check.txt 4d9db4b1effd7cb4f423022756337e158383862edee0df1cd05f1eaaf6a97fc0
