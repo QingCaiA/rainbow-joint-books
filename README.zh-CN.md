@@ -1,4 +1,17 @@
-# 九点图 C 超线性，换一条边就回到线性
+# 共顶点图的彩虹配额阈值
+
+[English](README.md)
+
+九点图 C 由宝石图与三页书按下图指定的位置共用一个顶点得到。替换一条边得到图 D。两图在指定逐色边数下的彩虹规避阈值增长阶不同。
+
+| 研究内容 | 结论与范围 |
+| --- | --- |
+| [C 的精确阶](SharpHinge/README.md) | 针对这张特定九点图，匹配的上下界给出 $g(C,k)=\Theta(k^{5/4})$。 |
+| [早期界与判据](#基础结果) | 原有下界证明 C 的增长超线性。共同邻点判据给出 D 的线性上界。 |
+
+## 基础结果
+
+**九点图 C 超线性，换一条边就回到线性**
 
 [论文与完整数学证明](PAPER.md) · [定理对应表](CLAIMS.md) · [查新报告](PRIORITY.md) · [Lean 核验](verification/check.txt) · [English](README.md)
 
@@ -8,7 +21,7 @@ $$
  k^{16/15}/L_C<g(C,k)\le 12289 k^{4/3}.
 $$
 
-**所以 $g(C,k)/k\to\infty$。** 左侧下界是新增结果，右侧上界由已知三页书结论转移。精确增长阶仍未确定。[正式声明](Rainbow/Brackets.lean) · [超线性](Rainbow/Contrast.lean)
+**所以 $g(C,k)/k\to\infty$。** 左侧下界是早期研究的结果，右侧上界由已知三页书结论转移。后续的[精确阶证明](SharpHinge/README.md)给出 $g(C,k)=\Theta(k^{5/4})$。[正式声明](Rainbow/Brackets.lean) · [超线性](Rainbow/Contrast.lean)
 
 ![C 与 D 的九点图，粗边表示至少有两个共同邻点，深色点 8 为粘合点](exchange.svg)
 

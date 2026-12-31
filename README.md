@@ -1,3 +1,17 @@
+# Rainbow thresholds for graphs joined at one vertex
+
+[中文](README.zh-CN.md)
+
+Graph C joins a gem and a three-page book at the position shown below. Replacing one edge gives graph D. Their rainbow avoidance thresholds under prescribed edge-colour counts have different growth rates.
+
+| Study | Result and scope |
+| --- | --- |
+| [Sharp order for C](SharpHinge/README.md) | Matching upper and lower bounds give $g(C,k)=\Theta(k^{5/4})$ for this particular nine-vertex graph. |
+| [Earlier bounds and tests](#base-results) | The original lower bound proves superlinear growth for C. The common-neighbour criterion gives a linear upper bound for D. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [The order of the rainbow quota threshold for a gem and a three-page book sharing one vertex](SharpHinge/README.md)
 
 宝石图与三页书共一点的彩虹配额阈值增长阶
@@ -8,9 +22,11 @@ This software supplement contains Lean 4.19.0 sources, Chinese mathematical note
 
 [数学报告](SharpHinge/研究结论与证明.md) · [Verification](SharpHinge/形式化核验与复算.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-joint-books/tree/7a8fe48972e0aa5b6b433bf9bd8f82611b832595)
 
----
+</details>
 
-# One-vertex unions and common neighbours in rainbow avoidance
+## Base results
+
+**One-vertex unions and common neighbours in rainbow avoidance**
 
 [中文说明](README.zh-CN.md) · [Paper and mathematical proofs in Chinese](PAPER.md) · [Theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Verification log](verification/check.txt)
 
@@ -24,7 +40,7 @@ $$
  k^{16/15}/L_C < g(C,k)\le 12289 k^{4/3}.
 $$
 
-Here $L_C$ is a positive integer. The exact order remains open. In D the bold edges contain the path $7,8,6,1$, giving $g(D,k)\le 8k$ for every positive $k$. [Bounds for C](Rainbow/Brackets.lean) · [Separation](Rainbow/Contrast.lean)
+Here $L_C$ is a positive integer. These bounds preceded the [sharp order Θ(k⁵ᐟ⁴)](SharpHinge/README.md) for C. In D the bold edges contain the path $7,8,6,1$, giving $g(D,k)\le 8k$ for every positive $k$. [Bounds for C](Rainbow/Brackets.lean) · [Separation](Rainbow/Contrast.lean)
 
 ## Problem and classification
 
